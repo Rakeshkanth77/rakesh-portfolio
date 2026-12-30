@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en" class="home-snap-active">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rakesh Kanth | Founder · Builder · Educator</title>
+  <meta name="description" content="PhD researcher and software engineer building high-reliability software systems, integrations, and automation pipelines built on trust.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <!-- Google Fonts Link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Variables Bridge and Main Stylesheet -->
+  <style>
+    :root {
+      --font-serif: 'Cormorant Garamond', serif;
+      --font-sans: 'Manrope', sans-serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+    }
+  </style>
+  <link rel="stylesheet" href="globals.css">
+<style>a[id$="-btn"]{text-decoration:none}</style></head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header class="header">
+    <div class="container nav-container">
+      <button onclick="switchView('home')" class="logo logo-btn-style" id="logo-button" style="background:none; border:none; text-align:left; cursor:pointer; padding:0; display:inline-flex; align-items:center; gap:12px;">
+        <img src="logo.png" alt="Rakesh Kanth Logo" style="height:32px; width:auto; border-radius:4px; object-fit:contain;">
+        Rakesh Kanth
+      </button>
+      <nav class="nav-menu">
+        <button 
+          onclick="switchView('home')"
+          class="nav-btn-tab active"
+          data-view="home"
+          id="nav-tab-home"
+        >
+          About
+        </button>
+        <button 
+          onclick="switchView('products')"
+          class="nav-btn-tab"
+          data-view="products"
+          id="nav-tab-products"
+        >
+          Resources
+        </button>
+        <button 
+          onclick="switchView('our-proof')"
+          class="nav-btn-tab"
+          data-view="our-proof"
+          id="nav-tab-our-proof"
+        >
+          Case Studies
+        </button>
+        <button 
+          onclick="switchView('educator')"
+          class="nav-btn-tab"
+          data-view="educator"
+          id="nav-tab-educator"
+        >
+          Articles & Blogs
+        </button>
+      </nav>
+      <div class="nav-actions">
+        <a href="mailto:rakeshkanth77@gmail.com?subject=Portfolio%20call%20request"  class="btn-nav" id="header-collaborate-btn">Email for a call</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="spa-main-content">
+    
+    <!-- ── VIEW: ABOUT / HOME ── -->
+    <div id="view-home" class="spa-view-section">
+      <!-- ── HERO SECTION ── -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-shell">
+            <span class="eyebrow">Founder · Builder · Educator</span>
+            <h1>Building reliable software and automation <em>you can trust.</em></h1>
+            <p>
+              I am a PhD researcher and software engineer. I combine scientific precision with practical coding to build secure, reliable automations and systems that help your business grow smoothly.
+            </p>
+            <div class="hero-actions">
+              <a href="mailto:rakeshkanth77@gmail.com?subject=Portfolio%20call%20request"  class="btn-primary" id="hero-collab-btn">Email for a call</a>
+              <button onclick="switchView('products')" class="btn-secondary" id="hero-products-btn">See my resources →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── ACADEMIC FOUNDATIONS SECTION ── -->
+      <section class="academic-foundations">
+        <div class="container">
+          <div class="about-container">
+            <div class="about-left">
+              <span class="section-label">Academic Foundations</span>
+              <h2 class="section-title" style="color: var(--white); text-align: left; margin-bottom: 1rem;">Research meets <em>execution</em></h2>
+              <p class="about-left-text" style="color: rgba(255, 255, 255, 0.85); text-align: left; margin-bottom: 1.5rem;">
+                I bring scientific precision to building digital products. My research focuses on using machine learning and artificial intelligence (AI) to solve complex data challenges—such as recognizing patterns in high-dimensional biological data to assist doctors. I apply this same rigorous, data-driven approach to design and build highly secure, reliable automations and agentic AI systems for businesses.
+              </p>
+              <div style="text-align: left; margin-bottom: 1.5rem;">
+                <a href="https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1771910/full" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="font-size: 0.85rem; padding: 0.6rem 1.2rem; display: inline-flex; align-items: center; gap: 8px;">
+                  <i class="ti ti-book-2"></i> Read My Published AI Research (Frontiers, 2026) →
+                </a>
+              </div>
+            </div>
+            <div class="about-right">
+              <h3>Researcher & Software Builder</h3>
+              <p>
+                Turning complex technology into simple, powerful tools. I build custom database integrations, automated workflows, smart AI systems, and developer tools.
+              </p>
+              
+              <div class="about-stats">
+                <div class="about-stat-item">
+                  <span class="about-stat-val">PhD</span>
+                  <span class="about-stat-lbl">Researcher</span>
+                </div>
+                <div class="about-stat-item">
+                  <span class="about-stat-val">3+</span>
+                  <span class="about-stat-lbl">Yrs Consulting</span>
+                </div>
+                <div class="about-stat-item">
+                  <span class="about-stat-val">100%</span>
+                  <span class="about-stat-lbl">Code Integrity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ── VIEW: RESOURCES ── -->
+    <section id="view-products" class="spa-view-section subpage-section" style="display: none;">
+      <div class="container">
+        <div class="section-header-compact">
+          <span class="section-label">Resources</span>
+          <h2>Software & Tools I've Built</h2>
+          <p>Clean, reliable, and open-source systems designed to automate workflows and handle complex processes.</p>
+        </div>
+
+        <div class="products-grid">
+          
+            <div class="product-card">
+              <div class="product-card-top">
+                <div class="product-card-meta">
+                  <div class="product-card-tags">
+                    
+                      <span class="product-tag">Django</span>
+                    
+                      <span class="product-tag">Python</span>
+                    
+                      <span class="product-tag">Productivity</span>
+                    
+                      <span class="product-tag">AI Tools</span>
+                    
+                  </div>
+                  <span class="product-card-metric">Portfolio project</span>
+                </div>
+                <h3>Chaos Control</h3>
+                <p>A tactical productivity system engineered for deep work. Combines Eisenhower priority matrices, Pomodoro focus blocks, and AI reflection diagnostics to structure complex mental clutter.</p>
+              </div>
+              <div class="product-card-actions" style="display: flex; gap: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.2rem; margin-top: auto;">
+                
+                
+                  <a href="https://github.com/Rakeshkanth77" target="_blank" rel="noopener noreferrer" class="product-card-link">
+                    GitHub profile <i class="ti ti-brand-github"></i>
+                  </a>
+                
+              </div>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VIEW: CASE STUDIES / OUR PROOF ── -->
+    <section id="view-our-proof" class="spa-view-section subpage-section" style="display: none;">
+      <div class="container">
+        <div class="section-header-compact">
+          <span class="section-label">Our Proof</span>
+          <h2>Client Solutions & Case Studies</h2>
+          <p>Real outcomes achieved by deploying high-reliability automations and custom systems.</p>
+        </div>
+
+        <div class="inner-view-card">
+          <div class="selector-bar">
+            
+              <button 
+                class="selector-pill active" 
+                data-industry="crm"
+                onclick="switchProof('crm')"
+              >
+                AutoSync CRM
+                
+              </button>
+            
+              <button 
+                class="selector-pill " 
+                data-industry="agency"
+                onclick="switchProof('agency')"
+              >
+                Consulting Operations
+                
+              </button>
+            
+              <button 
+                class="selector-pill " 
+                data-industry="education"
+                onclick="switchProof('education')"
+              >
+                LearnCode Hub
+                
+              </button>
+            
+              <button 
+                class="selector-pill " 
+                data-industry="document"
+                onclick="switchProof('document')"
+              >
+                DocuExtract AI
+                
+              </button>
+            
+              <button 
+                class="selector-pill " 
+                data-industry="retail"
+                onclick="switchProof('retail')"
+              >
+                Review Response Agent
+                
+              </button>
+            
+              <button 
+                class="selector-pill " 
+                data-industry="property"
+                onclick="switchProof('property')"
+              >
+                Real Estate Automation
+                
+              </button>
+            
+          </div>
+
+          
+            <div 
+              id="proof-crm" 
+              class="outcomes-detail-layout" 
+              style="display: grid;"
+            >
+              <div class="outcomes-info-card">
+                <span class="outcome-badge">20k+ daily automated syncs</span>
+                <h3>AutoSync CRM</h3>
+                <p class="outcome-subtitle">CRM Integration &amp; Workflow Automation</p>
+
+                <div class="outcome-stats-row">
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">25 hrs</span>
+                    <span class="outcome-stat-lbl">Admin saved / wk</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">£10k</span>
+                    <span class="outcome-stat-lbl">Budget saved</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">5.0★</span>
+                    <span class="outcome-stat-lbl">Client score</span>
+                  </div>
+                </div>
+                
+                  <div class="outcome-actions">
+                    <a href="https://github.com/Rakeshkanth77/AutoSync_CRM" target="_blank" rel="noopener noreferrer" class="btn-impact">
+                      <i class="ti ti-arrow-up-right"></i> View Project
+                    </a>
+                  </div>
+                
+              </div>
+
+              <div class="outcomes-narrative-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div>
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-settings" style="color: var(--accent-gold-deep);"></i> System Architecture
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Database Link:</strong>Connects local spreadsheets and internal databases directly to CRM platforms.
+                      </li>
+                    
+                      <li>
+                        <strong>API Rate Handling:</strong>Handles API limits and connection failures dynamically without loss of data.
+                      </li>
+                    
+                      <li>
+                        <strong>Workflow Triggers:</strong>Sets off sequences (like text alerts or onboarding folders) when fields change.
+                      </li>
+                    
+                  </ul>
+                </div>
+                
+                <div style="border-top: 1px solid var(--line); padding-top: 1.5rem;">
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-chart-bar" style="color: var(--accent-gold-deep);"></i> Business Impact
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Platform Fees:</strong>Avoided over £10k/year in third-party automation tools and subscription platforms.
+                      </li>
+                    
+                      <li>
+                        <strong>Daily Volume:</strong>Seamlessly coordinates 20k+ database transactions and updates every day.
+                      </li>
+                    
+                      <li>
+                        <strong>Lead Latency:</strong>Reduced the wait time for contact sync from hours to absolute real-time.
+                      </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+          
+            <div 
+              id="proof-agency" 
+              class="outcomes-detail-layout" 
+              style="display: none;"
+            >
+              <div class="outcomes-info-card">
+                <span class="outcome-badge">Recovered 28% billable hours</span>
+                <h3>Operations Automation for Consulting Teams</h3>
+                <p class="outcome-subtitle">Client onboarding and automated weekly KPI reporting</p>
+
+                <div class="outcome-stats-row">
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">22 hrs</span>
+                    <span class="outcome-stat-lbl">Admin saved / wk</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">£12k</span>
+                    <span class="outcome-stat-lbl">Budget saved</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">4.8★</span>
+                    <span class="outcome-stat-lbl">Client score</span>
+                  </div>
+                </div>
+                
+                  <div class="outcome-actions">
+                    <a href="https://github.com/Rakeshkanth77/consulting-operations-automation" target="_blank" rel="noopener noreferrer" class="btn-impact">
+                      <i class="ti ti-arrow-up-right"></i> View Project
+                    </a>
+                  </div>
+                
+              </div>
+
+              <div class="outcomes-narrative-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div>
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-settings" style="color: var(--accent-gold-deep);"></i> System Architecture
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Client Onboarding:</strong>Set up an automatic setup process that triggers as soon as a contract is signed, creating shared folders and chat channels without any manual clicks.
+                      </li>
+                    
+                      <li>
+                        <strong>Automated Weekly Reports:</strong>Programmed a smart reporting assistant that gathers performance data from Facebook and Google Ads into simple weekly email updates.
+                      </li>
+                    
+                      <li>
+                        <strong>Lead Qualification:</strong>Built a friendly online questionnaire that filters and qualifies prospective clients, booking their appointments automatically.
+                      </li>
+                    
+                  </ul>
+                </div>
+                
+                <div style="border-top: 1px solid var(--line); padding-top: 1.5rem;">
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-chart-bar" style="color: var(--accent-gold-deep);"></i> Business Impact
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Billable Hours:</strong>Recovered 28% of billable consulting hours by automating client onboarding &amp; draft proposals.
+                      </li>
+                    
+                      <li>
+                        <strong>Report Compilation:</strong>KPI metrics compilation from Google and Facebook ads reduced from 3 hours to 18 minutes.
+                      </li>
+                    
+                      <li>
+                        <strong>Customer Satisfaction:</strong>Scaled support responses 24/7, maintaining a 4.8★ client score.
+                      </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+          
+            <div 
+              id="proof-education" 
+              class="outcomes-detail-layout" 
+              style="display: none;"
+            >
+              <div class="outcomes-info-card">
+                <span class="outcome-badge">5k+ active hands-on learners</span>
+                <h3>LearnCode Hub</h3>
+                <p class="outcome-subtitle">Interactive Education Coding Platform</p>
+
+                <div class="outcome-stats-row">
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">10 hrs</span>
+                    <span class="outcome-stat-lbl">Admin saved / wk</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">5,000+</span>
+                    <span class="outcome-stat-lbl">Budget saved</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">4.9★</span>
+                    <span class="outcome-stat-lbl">Client score</span>
+                  </div>
+                </div>
+                
+                  <div class="outcome-actions">
+                    <a href="https://github.com/Rakeshkanth77/LearnCode_Hub" target="_blank" rel="noopener noreferrer" class="btn-impact">
+                      <i class="ti ti-arrow-up-right"></i> View Project
+                    </a>
+                  </div>
+                
+              </div>
+
+              <div class="outcomes-narrative-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div>
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-settings" style="color: var(--accent-gold-deep);"></i> System Architecture
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Browser Sandbox:</strong>Runs JavaScript, HTML, and CSS in a secure browser sandbox without local setup.
+                      </li>
+                    
+                      <li>
+                        <strong>Step-by-Step Lessons:</strong>Provides interactive instructions and checks student work instantly.
+                      </li>
+                    
+                      <li>
+                        <strong>Secure Hosting:</strong>Manages load spikes seamlessly through serverless containers.
+                      </li>
+                    
+                  </ul>
+                </div>
+                
+                <div style="border-top: 1px solid var(--line); padding-top: 1.5rem;">
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-chart-bar" style="color: var(--accent-gold-deep);"></i> Business Impact
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>User Scaling:</strong>Scaled to support 5,000+ active learners using lightweight secure runtimes.
+                      </li>
+                    
+                      <li>
+                        <strong>Setup Friction:</strong>Zero software installation needed, letting new students begin coding in seconds.
+                      </li>
+                    
+                      <li>
+                        <strong>Immediate Feedback:</strong>Automated grading logic checks submissions instantly, reducing teacher workload.
+                      </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+          
+            <div 
+              id="proof-document" 
+              class="outcomes-detail-layout" 
+              style="display: none;"
+            >
+              <div class="outcomes-info-card">
+                <span class="outcome-badge">99% extraction accuracy</span>
+                <h3>DocuExtract AI</h3>
+                <p class="outcome-subtitle">AI Invoice &amp; Document Processing</p>
+
+                <div class="outcome-stats-row">
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">15 hrs</span>
+                    <span class="outcome-stat-lbl">Admin saved / wk</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">90%</span>
+                    <span class="outcome-stat-lbl">Budget saved</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">4.9★</span>
+                    <span class="outcome-stat-lbl">Client score</span>
+                  </div>
+                </div>
+                
+                  <div class="outcome-actions">
+                    <a href="https://github.com/Rakeshkanth77/DocuExtract_AI" target="_blank" rel="noopener noreferrer" class="btn-impact">
+                      <i class="ti ti-arrow-up-right"></i> View Project
+                    </a>
+                  </div>
+                
+              </div>
+
+              <div class="outcomes-narrative-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div>
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-settings" style="color: var(--accent-gold-deep);"></i> System Architecture
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>PDF Parsing:</strong>Connects securely to email inboxes to scan incoming invoices and receipts.
+                      </li>
+                    
+                      <li>
+                        <strong>Pattern Recognition:</strong>Uses machine learning models to capture date, totals, and line items.
+                      </li>
+                    
+                      <li>
+                        <strong>System Sync:</strong>Pushes processed data straight to accounting software via secure APIs.
+                      </li>
+                    
+                  </ul>
+                </div>
+                
+                <div style="border-top: 1px solid var(--line); padding-top: 1.5rem;">
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-chart-bar" style="color: var(--accent-gold-deep);"></i> Business Impact
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Entry Efficiency:</strong>Speeds up receipt processing time from 5 minutes per document to under 5 seconds.
+                      </li>
+                    
+                      <li>
+                        <strong>Data Reliability:</strong>Reached a 99% accuracy rate, eliminating typical human typing mistakes.
+                      </li>
+                    
+                      <li>
+                        <strong>Admin Cost:</strong>Cuts manual billing administration costs by over 90%.
+                      </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+          
+            <div 
+              id="proof-retail" 
+              class="outcomes-detail-layout" 
+              style="display: none;"
+            >
+              <div class="outcomes-info-card">
+                <span class="outcome-badge">94% customer queries auto-resolved</span>
+                <h3>Review Response Agent</h3>
+                <p class="outcome-subtitle">E-commerce Support &amp; AI Feedback Assistant</p>
+
+                <div class="outcome-stats-row">
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">+41%</span>
+                    <span class="outcome-stat-lbl">Admin saved / wk</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">18 hrs</span>
+                    <span class="outcome-stat-lbl">Budget saved</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">4.9★</span>
+                    <span class="outcome-stat-lbl">Client score</span>
+                  </div>
+                </div>
+                
+                  <div class="outcome-actions">
+                    <a href="https://autoreviewresponseagent-mgq738p22rpfpyr22mwc4q.streamlit.app/?embed=true" target="_blank" rel="noopener noreferrer" class="btn-impact">
+                      <i class="ti ti-arrow-up-right"></i> View Project
+                    </a>
+                  </div>
+                
+              </div>
+
+              <div class="outcomes-narrative-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div>
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-settings" style="color: var(--accent-gold-deep);"></i> System Architecture
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Order Tracker Bot:</strong>Connected email and SMS help desks to the online store database, instantly answering customer questions with live tracking links.
+                      </li>
+                    
+                      <li>
+                        <strong>Return Management:</strong>Configured automated returns processing that sends return shipping labels and updates stock levels automatically.
+                      </li>
+                    
+                      <li>
+                        <strong>Abandoned Cart Re-engagement:</strong>Designed friendly automated emails to follow up with customers who left items in their cart, recovering 15% of lost sales.
+                      </li>
+                    
+                  </ul>
+                </div>
+                
+                <div style="border-top: 1px solid var(--line); padding-top: 1.5rem;">
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-chart-bar" style="color: var(--accent-gold-deep);"></i> Business Impact
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Auto-Resolution:</strong>Successfully resolved 94% of typical order tracking and return tickets without human agents.
+                      </li>
+                    
+                      <li>
+                        <strong>Returns Duration:</strong>Shortened average processing cycle from 4 days to 1 day.
+                      </li>
+                    
+                      <li>
+                        <strong>Cart Recovery:</strong>Abandoned cart automated email campaigns successfully recovered 15% of lost checkouts.
+                      </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+          
+            <div 
+              id="proof-property" 
+              class="outcomes-detail-layout" 
+              style="display: none;"
+            >
+              <div class="outcomes-info-card">
+                <span class="outcome-badge">Saved 47 admin hours / week</span>
+                <h3>London Real Estate Automation</h3>
+                <p class="outcome-subtitle">Custom integrations for tenant operations &amp; bookings</p>
+
+                <div class="outcome-stats-row">
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">47 hrs</span>
+                    <span class="outcome-stat-lbl">Admin saved / wk</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">£25k</span>
+                    <span class="outcome-stat-lbl">Budget saved</span>
+                  </div>
+                  <div class="outcome-stat">
+                    <span class="outcome-stat-val">4.9★</span>
+                    <span class="outcome-stat-lbl">Client score</span>
+                  </div>
+                </div>
+                
+                  <div class="outcome-actions">
+                    <a href="https://github.com/Rakeshkanth77/real-estate-automation" target="_blank" rel="noopener noreferrer" class="btn-impact">
+                      <i class="ti ti-arrow-up-right"></i> View Project
+                    </a>
+                  </div>
+                
+              </div>
+
+              <div class="outcomes-narrative-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                <div>
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-settings" style="color: var(--accent-gold-deep);"></i> System Architecture
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Viewing Scheduler:</strong>Programmed an automatic booking system that connects property portals (like Rightmove) directly to the client&#x27;s internal database.
+                      </li>
+                    
+                      <li>
+                        <strong>Maintenance Triage:</strong>Built a smart WhatsApp and SMS chat assistant that reads tenant issues and automatically files repair tickets.
+                      </li>
+                    
+                      <li>
+                        <strong>Rent Notifications:</strong>Set up automatic payment tracking and polite reminders, reducing late rent by 60%.
+                      </li>
+                    
+                  </ul>
+                </div>
+                
+                <div style="border-top: 1px solid var(--line); padding-top: 1.5rem;">
+                  <h4 style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 6px; font-family: var(--font-sans-family); font-size: 0.95rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink);">
+                    <i class="ti ti-chart-bar" style="color: var(--accent-gold-deep);"></i> Business Impact
+                  </h4>
+                  <ul class="narrative-bullet-list">
+                    
+                      <li>
+                        <strong>Admin Workload:</strong>Reduced administrative workload by 47 hours per week via automated scheduler and auto-triage.
+                      </li>
+                    
+                      <li>
+                        <strong>Late Payments:</strong>Polite automated WhatsApp/SMS sequences reduced late rent by 60%.
+                      </li>
+                    
+                      <li>
+                        <strong>Portfolio Scaling:</strong>Allowed the business to grow its property portfolio by 40% without hiring additional admin staff.
+                      </li>
+                    
+                  </ul>
+                </div>
+              </div>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VIEW: ARTICLES & BLOGS (FORMERLY EDUCATOR) ── -->
+    <section id="view-educator" class="spa-view-section subpage-section" style="display: none;">
+      <div class="container">
+        <div class="section-header-compact" style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">
+          <span class="section-label">Articles & Blogs</span>
+          <h2>Published Articles & Research</h2>
+          <p>Sharing automation blueprints, technical essays, and peer-reviewed artificial intelligence research.</p>
+        </div>
+
+        <div class="educator-layout-centered" style="max-width: 800px; margin: 0 auto; width: 100%;">
+          <!-- Published Journals -->
+          <div class="articles-column" style="display: flex; flex-direction: column; gap: 2.2rem; width: 100%;">
+            <h3 class="column-title" style="border-bottom: 1px solid var(--line); padding-bottom: 0.8rem; display: flex; align-items: center; gap: 10px; font-family: var(--font-serif-family); font-size: 1.7rem; font-weight: 600; color: var(--ink);">
+              <i class="ti ti-book-2" style="color: var(--accent-gold-deep); font-size: 1.5rem;"></i> Published Articles & Journals
+            </h3>
+            
+            
+              <a href="https://www.frontiersin.org/journals/systems-biology/articles/10.3389/fsysb.2026.1771910/full" target="_blank" rel="noopener noreferrer" class="article-card">
+                <div class="card-badge-row" style="display: flex; gap: 8px; margin-bottom: 0.2rem;">
+                  <span class="card-badge" style="font-family: var(--font-mono-family); font-size: 0.68rem; font-weight: 700; text-transform: uppercase; background: rgba(189, 162, 130, 0.12); color: var(--accent-gold-deep); padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(189, 162, 130, 0.2); display: inline-block;">
+                    Peer-Reviewed Journal
+                  </span>
+                </div>
+                <h4>AI-Powered Pattern Recognition in Complex Biological Data (Published Journal)</h4>
+                <p>A scientific study published in Frontiers in Systems Biology (June 2026). This research demonstrates how advanced machine learning models can analyze complex, high-dimensional datasets to identify hidden pattern markers with up to 100% accuracy, showing the power of AI in solving high-stakes prediction tasks.</p>
+                <span class="article-link">
+                  Read Article <i class="ti ti-arrow-up-right"></i>
+                </span>
+              </a>
+            
+              <a href="https://github.com/Rakeshkanth77" target="_blank" rel="noopener noreferrer" class="article-card">
+                <div class="card-badge-row" style="display: flex; gap: 8px; margin-bottom: 0.2rem;">
+                  <span class="card-badge" style="font-family: var(--font-mono-family); font-size: 0.68rem; font-weight: 700; text-transform: uppercase; background: rgba(189, 162, 130, 0.12); color: var(--accent-gold-deep); padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(189, 162, 130, 0.2); display: inline-block;">
+                    Technical Article
+                  </span>
+                </div>
+                <h4>How to Build Digital Systems People Trust</h4>
+                <p>A guide on how to design secure, reliable software and websites that protect user data and run without crashing.</p>
+                <span class="article-link">
+                  GitHub profile <i class="ti ti-arrow-up-right"></i>
+                </span>
+              </a>
+            
+              <a href="https://github.com/Rakeshkanth77" target="_blank" rel="noopener noreferrer" class="article-card">
+                <div class="card-badge-row" style="display: flex; gap: 8px; margin-bottom: 0.2rem;">
+                  <span class="card-badge" style="font-family: var(--font-mono-family); font-size: 0.68rem; font-weight: 700; text-transform: uppercase; background: rgba(189, 162, 130, 0.12); color: var(--accent-gold-deep); padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(189, 162, 130, 0.2); display: inline-block;">
+                    Technical Article
+                  </span>
+                </div>
+                <h4>How Academic Research Helps Build Better Business Software</h4>
+                <p>My personal reflections on using scientific methods and precise testing to build reliable, high-performance applications.</p>
+                <span class="article-link">
+                  GitHub profile <i class="ti ti-arrow-up-right"></i>
+                </span>
+              </a>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SOCIALS BAR SECTION (Directly Above Footer) ── -->
+    <section class="socials-bar-section">
+      <h3 class="socials-title">Follow the Journey</h3>
+      <ul class="socials-list"><li><a class="social-item-link" href="mailto:rakeshkanth77@gmail.com?subject=Portfolio%20call%20request">rakeshkanth77@gmail.com</a></li>
+        <li>
+          <a href="https://www.linkedin.com/in/rakesh-kanth-andugala/" target="_blank" rel="noopener noreferrer" class="social-item-link">
+            <i class="ti ti-brand-linkedin"></i> LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Rakeshkanth77" target="_blank" rel="noopener noreferrer" class="social-item-link">
+            <i class="ti ti-brand-github"></i> GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@Rakeshkanth77" target="_blank" rel="noopener noreferrer" class="social-item-link">
+            <i class="ti ti-brand-youtube"></i> YouTube
+          </a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ── COMPACT FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-shell">
+      <div class="footer-left">
+        <p>© 2026 RAKESH KANTH. ALL RIGHTS RESERVED.</p>
+      </div>
+      <div class="footer-actions">
+        <a href="mailto:rakeshkanth77@gmail.com?subject=Portfolio%20call%20request"  class="btn-nav" id="footer-collaborate-btn" style="padding: 0.5rem 1.2rem; font-size: 0.75rem;">Email for a call</a>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:rakeshkanth77@gmail.com?subject=Portfolio%20call%20request"  style="background:none; border:none; color:var(--accent-gold-deep); font-weight:700; cursor:pointer; font-size:0.85rem; text-transform:uppercase; letter-spacing:0.04em;">Email for a call</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. SPA View Switching
+    function switchView(viewName) {
+      // Hide all main view sections
+      document.querySelectorAll('.spa-view-section').forEach(section => {
+        section.style.display = 'none';
+      });
+
+      // Show targeted view section
+      const activeSection = document.getElementById('view-' + viewName);
+      if (activeSection) {
+        activeSection.style.display = 'block';
+      }
+
+      // Update navbar tab highlights
+      document.querySelectorAll('.nav-btn-tab').forEach(tab => {
+        if (tab.getAttribute('data-view') === viewName) {
+          tab.classList.add('active');
+        } else {
+          tab.classList.remove('active');
+        }
+      });
+
+      // Toggle scroll snapping: only active on home (about) view
+      if (viewName === 'home') {
+        document.documentElement.classList.add('home-snap-active');
+      } else {
+        document.documentElement.classList.remove('home-snap-active');
+      }
+
+      // Scroll to top of viewport
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // 2. Case Studies Switching
+    function switchProof(industry) {
+      // Hide all outcomes grids
+      document.querySelectorAll('.outcomes-detail-layout').forEach(layout => {
+        layout.style.display = 'none';
+      });
+      // Show targeted outcomes grid
+      const targetLayout = document.getElementById('proof-' + industry);
+      if (targetLayout) targetLayout.style.display = 'grid';
+
+      // Highlight active industry selector pill
+      document.querySelectorAll('[data-industry]').forEach(pill => {
+        if (pill.getAttribute('data-industry') === industry) {
+          pill.classList.add('active');
+        } else {
+          pill.classList.remove('active');
+        }
+      });
+    }
+
+
+</script>
+</body></html>
